@@ -1,0 +1,83 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "opening-hours-block/opening-hours",
+	"version": "0.1.0",
+	"title": "Opening Hours",
+	"category": "widgets",
+	"icon": "clock",
+	"description": "Show weekly opening hours and whether the business is open now.",
+	"keywords": [
+		"hours",
+		"business",
+		"schedule"
+	],
+	"textdomain": "opening-hours-block",
+	"attributes": {
+		"heading": {
+			"type": "string",
+			"default": "Opening hours"
+		},
+		"showStatus": {
+			"type": "boolean",
+			"default": true
+		},
+		"hours": {
+			"type": "array",
+			"default": [
+				{
+					"closed": false,
+					"opens": "09:00",
+					"closes": "17:00"
+				},
+				{
+					"closed": false,
+					"opens": "09:00",
+					"closes": "17:00"
+				},
+				{
+					"closed": false,
+					"opens": "09:00",
+					"closes": "17:00"
+				},
+				{
+					"closed": false,
+					"opens": "09:00",
+					"closes": "17:00"
+				},
+				{
+					"closed": false,
+					"opens": "09:00",
+					"closes": "17:00"
+				},
+				{
+					"closed": true,
+					"opens": "09:00",
+					"closes": "17:00"
+				},
+				{
+					"closed": true,
+					"opens": "09:00",
+					"closes": "17:00"
+				}
+			]
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide"
+		],
+		"color": {
+			"background": true,
+			"text": true
+		},
+		"spacing": {
+			"padding": true,
+			"margin": true
+		}
+	},
+	"editorScript": "file:./index.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}
